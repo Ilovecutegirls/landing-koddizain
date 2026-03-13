@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Студия веб-разработки "КодДизайн"</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
+  <style>
+    .nav-link {
+      position: relative;
+      margin: 0 10px;
+      transition: all 0.3s;
+    }
+    .nav-link:hover {
+      color: #0d6efd !important;
+    }
+    .nav-link::after {
+      content: '';
+      position: absolute;
+      width: 0;
+      height: 2px;
+      bottom: 0;
+      left: 0;
+      background-color: #0d6efd;
+      transition: width 0.3s;
+    }
+    .nav-link:hover::after {
+      width: 100%;
+    }
+    .service-card {
+      transition: transform 0.3s;
+      border: none;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    }
+    .service-card:hover {
+      transform: translateY(-5px);
+    }
+    .contact-form {
+      background: #f8f9fa;
+      border-radius: 10px;
+      padding: 30px;
+    }
+    footer {
+      background: #343a40;
+      color: white;
+    }
+  </style>
+</head>
+<body style="scroll-behavior:smooth;">
+  <!-- Шапка -->
+  <header class="py-3 border-bottom">
+    <div class="container">
+      <div class="d-flex justify-content-between align-items-center">
+        <a href="#" class="text-decoration-none">
+          <div class="d-flex align-items-center">
+            <i class="bi bi-code-square fs-2 text-primary me-2"></i>
+            <span class="fs-4 fw-bold text-dark">КодДизайн</span>
+          </div>
+        </a>
+        
+        <nav class="d-flex align-items-center">
+          <ul class="nav d-none d-md-flex me-4">
+            <li class="nav-item"><a href="#services" class="nav-link text-dark">Услуги</a></li>
+            <li class="nav-item"><a href="#pricing" class="nav-link text-dark">Цены</a></li>
+            <li class="nav-item"><a href="#contact" class="nav-link text-dark">Контакты</a></li>
+          </ul>
+          <div>
+            <a href="#pricing" class="btn btn-outline-primary me-2">Цены</a>
+            <a href="#contact" class="btn btn-primary">Обсудить проект</a>
+          </div>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <section class="py-5 bg-light border-bottom">
+    <div class="container">
+      <div class="row align-items-center g-4">
+        <div class="col-lg-7">
+          <h1 class="display-5 fw-bold mb-3">Разработка сайтов и digital-решений для бизнеса</h1>
+          <p class="lead text-secondary mb-4">Адаптивные лендинги, корпоративные сайты и интерфейсы с понятной структурой, современным дизайном и формами обратной связи.</p>
+          <div class="d-flex flex-wrap gap-2">
+            <a href="#services" class="btn btn-primary btn-lg">Посмотреть услуги</a>
+            <a href="#contact" class="btn btn-outline-primary btn-lg">Оставить заявку</a>
+          </div>
+        </div>
+        <div class="col-lg-5">
+          <div class="card shadow-sm border-0">
+            <div class="card-body p-4">
+              <h3 class="h5 mb-3">Почему выбирают КодДизайн</h3>
+              <ul class="list-unstyled mb-0">
+                <li class="mb-2"><i class="bi bi-check-circle-fill text-primary me-2"></i>Адаптивная верстка под ПК и мобильные</li>
+                <li class="mb-2"><i class="bi bi-check-circle-fill text-primary me-2"></i>Понятная структура и логика блоков</li>
+                <li class="mb-2"><i class="bi bi-check-circle-fill text-primary me-2"></i>Форма заявки и контакты на одной странице</li>
+                <li><i class="bi bi-check-circle-fill text-primary me-2"></i>Аккуратная подача услуг и цен</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- Основной контент -->
+  <main class="container my-5">
+    <!-- Секция с кнопками -->
+    <section id="services" class="mb-5">
+      <h2 class="text-center mb-5">Что мы предлагаем</h2>
+      <div class="row g-4">
+        <div class="col-md-3 col-6">
+          <div class="card service-card h-100 text-center p-3">
+            <i class="bi bi-laptop fs-1 text-primary mb-3"></i>
+            <h5>Сайты под ключ</h5>
+            <p class="text-muted small">От визитки до интернет-магазина с индивидуальным дизайном</p>
+          </div>
+        </div>
+        <div class="col-md-3 col-6">
+          <div class="card service-card h-100 text-center p-3">
+            <i class="bi bi-phone fs-1 text-primary mb-3"></i>
+            <h5>Мобильные приложения</h5>
+            <p class="text-muted small">Нативные и кроссплатформенные решения для бизнеса</p>
+          </div>
+        </div>
+        <div class="col-md-3 col-6">
+          <div class="card service-card h-100 text-center p-3">
+            <i class="bi bi-graph-up fs-1 text-primary mb-3"></i>
+            <h5>Продвижение</h5>
+            <p class="text-muted small">SEO, контекстная реклама и SMM для привлечения клиентов</p>
+          </div>
+        </div>
+        <div class="col-md-3 col-6">
+          <div class="card service-card h-100 text-center p-3">
+            <i class="bi bi-pencil-square fs-1 text-primary mb-3"></i>
+            <h5>Дизайн</h5>
+            <p class="text-muted small">Уникальный фирменный стиль и UX/UI дизайн</p>
+          </div>
+        </div>
+        <div class="col-md-3 col-6">
+          <div class="card service-card h-100 text-center p-3">
+            <i class="bi bi-gear fs-1 text-primary mb-3"></i>
+            <h5>Техподдержка</h5>
+            <p class="text-muted small">Постоянное обслуживание и доработка вашего проекта</p>
+          </div>
+        </div>
+        <div class="col-md-3 col-6">
+          <div class="card service-card h-100 text-center p-3">
+            <i class="bi bi-chat-left-text fs-1 text-primary mb-3"></i>
+            <h5>Консультации</h5>
+            <p class="text-muted small">Помощь в выборе технологий и стратегии развития</p>
+          </div>
+        </div>
+        <div class="col-md-3 col-6">
+          <div class="card service-card h-100 text-center p-3">
+            <i class="bi bi-shield-check fs-1 text-primary mb-3"></i>
+            <h5>Безопасность</h5>
+            <p class="text-muted small">Аудит и защита вашего сайта от взлома</p>
+          </div>
+        </div>
+        <div class="col-md-3 col-6">
+          <div class="card service-card h-100 text-center p-3">
+            <i class="bi bi-cloud-upload fs-1 text-primary mb-3"></i>
+            <h5>Хостинг</h5>
+            <p class="text-muted small">Надежное размещение с гарантией uptime 99.9%</p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Таблица с ценами -->
+    <section id="pricing" class="mb-5">
+      <h2 class="text-center mb-5">Примерные расценки</h2>
+      <div class="table-responsive">
+        <table class="table table-hover">
+          <thead class="table-light">
+            <tr>
+              <th>Услуга</th>
+              <th>Описание</th>
+              <th>Сроки</th>
+              <th>Цена</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Лендинг</td>
+              <td>Одностраничник с адаптивным дизайном и формой заявки</td>
+              <td>5-7 дней</td>
+              <td>от 15 000 ₽</td>
+            </tr>
+            <tr>
+              <td>Корпоративный сайт</td>
+              <td>Сайт компании с каталогом до 20 позиций и CMS</td>
+              <td>2-3 недели</td>
+              <td>от 45 000 ₽</td>
+            </tr>
+            <tr>
+              <td>Интернет-магазин</td>
+              <td>Полнофункциональный магазин с оплатой и кабинетом клиента</td>
+              <td>4-6 недель</td>
+              <td>от 90 000 ₽</td>
+            </tr>
+            <tr>
+              <td>SEO продвижение</td>
+              <td>Комплекс работ по выводу в ТОП-10 Яндекс/Google</td>
+              <td>от 3 месяцев</td>
+              <td>от 20 000 ₽/мес</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="alert alert-info mt-4">
+        <i class="bi bi-info-circle me-2"></i>Точная стоимость рассчитывается индивидуально после обсуждения деталей проекта.
+      </div>
+    </section>
+
+    <!-- Форма обратной связи -->
+    <section id="contact" class="contact-form">
+      <h2 class="text-center mb-4">Свяжитесь с нами</h2>
+      <form>
+        <div class="row g-3">
+          <div class="col-md-6">
+            <label for="name" class="form-label">Ваше имя *</label>
+            <input type="text" class="form-control" id="name" required>
+          </div>
+          <div class="col-md-6">
+            <label for="email" class="form-label">Email *</label>
+            <input type="email" class="form-control" id="email" required>
+          </div>
+          <div class="col-12">
+            <label for="phone" class="form-label">Телефон</label>
+            <input type="tel" class="form-control" id="phone" placeholder="+7 (___) ___-____">
+          </div>
+          <div class="col-12">
+            <label for="message" class="form-label">Опишите ваш проект</label>
+            <textarea class="form-control" id="message" rows="3"></textarea>
+          </div>
+          <div class="col-12">
+            <div class="form-check">
+              <input class="form-check-input" type="checkbox" id="agree" required>
+              <label class="form-check-label" for="agree">Я согласен на обработку персональных данных</label>
+            </div>
+          </div>
+          <div class="col-12 text-center">
+            <button type="submit" class="btn btn-primary px-4 py-2">
+              <i class="bi bi-send me-2"></i>Отправить заявку
+            </button>
+          </div>
+        </div>
+      </form>
+    </section>
+  </main>
+  <!-- Подвал -->
+  <footer class="py-4 mt-5">
+    <div class="container">
+      <div class="row">
+        <div class="col-md-4 mb-3">
+          <h5>КодДизайн</h5>
+          <p class="text-white-50 small">Создаем цифровые решения для вашего бизнеса с 2015 года</p>
+        </div>
+        <div class="col-md-4 mb-3">
+          <h5>Контакты</h5>
+          <ul class="list-unstyled">
+            <li><i class="bi bi-telephone me-2"></i> +7 (495) 123-45-67</li>
+            <li><i class="bi bi-envelope me-2"></i> info@koddizain.ru</li>
+            <li><i class="bi bi-geo-alt me-2"></i> Москва, ул. Примерная, 15</li>
+          </ul>
+        </div>
+        <div class="col-md-4 mb-3">
+          <h5>Мы в соцсетях</h5>
+          <div class="social-links">
+            <a href="#" class="text-white me-3"><i class="bi bi-telegram fs-4"></i></a>
+            <a href="#" class="text-white me-3"><i class="bi bi-whatsapp fs-4"></i></a>
+            <a href="#" class="text-white me-3"><i class="bi bi-vk fs-4"></i></a>
+            <a href="#" class="text-white"><i class="bi bi-instagram fs-4"></i></a>
+          </div>
+          <div class="mt-3">
+            <a href="#" class="text-white-50 small me-3">Политика конфиденциальности</a>
+            <a href="#" class="text-white-50 small">Договор-оферта</a>
+          </div>
+        </div>
+      </div>
+      <hr class="my-3">
+      <div class="text-center small">
+        © 2023 Студия веб-разработки "КодДизайн". Все права защищены.
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
